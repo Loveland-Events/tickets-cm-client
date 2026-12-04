@@ -1,13 +1,12 @@
 {
-  "client_id": "https://NAAM.github.io/tickets-cm-client/client.json",
+  "client_id": "https://loveland-events.github.io/tickets-cm-client/client.json",
   "client_name": "Tickets Loveland",
-  "client_uri": "https://NAAM.github.io/tickets-cm-client/",
+  "client_uri": "https://loveland-events.github.io/tickets-cm-client/",
   "redirect_uris": [
     "http://127.0.0.1:8050/cm-mcp/callback",
     "http://localhost:8050/cm-mcp/callback"
   ],
   "grant_types": ["authorization_code", "refresh_token"],
   "response_types": ["code"],
-  "token_endpoint_auth_method": "none",
-  "scope": "mcp:tools offline_access"
+  "token_endpoint_auth_method": "none"
 }
